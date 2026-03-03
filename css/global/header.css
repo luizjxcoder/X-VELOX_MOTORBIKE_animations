@@ -1,0 +1,144 @@
+.header-bg{
+    background-color: var(--cor-12) ;
+}
+
+.header{
+    display: flex ;
+    flex-wrap: wrap;
+    gap: 20px; /*Distancia dos elementos no modo responsivo*/
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+
+
+.header-menu{
+    display: flex ;
+    gap: 40px;
+}
+
+.header-menu a{ /* Aumenta area de contato do link interno*/
+    background: var(--cor-11);
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 4px;
+    align-items: center;
+    
+}
+
+.header-menu a:after{ /*Elemento com transições abaixo dos menus no header*/
+    content: "";
+    display: block;
+    height: 2px;
+    width: 0px;
+    background: var(--cor-0);
+    margin-top: 4px;
+    transition: 0.3s;
+    
+}
+
+.header-menu a:hover:after, /*Elemento abaixo do header menus*/
+.header-menu a.ativo::after{
+    width: 100%;
+}
+
+/*RESPONSIVO*/
+@media (max-width: 1100px){
+    .header-menu{ 
+        font-size: 40px; 
+        gap: 20px;
+    }   
+
+    .header img{
+        width: 300px;
+    }
+ 
+     .header-menu a{ 
+        font-size: 18px; 
+        gap: 20px;
+    }
+}
+
+    .header-menu a{
+        background: var(--cor-11);
+        padding: 12px 16px;
+        border-radius: 4px; 
+    }
+
+    .header-menu a:hover{ 
+        background-color: var(--cor-10);
+    }
+    .header a:after{
+        display: none;
+    }
+
+@media (max-width: 900px){
+    .header-menu{
+       gap: auto;  
+    }    
+    .container{
+      justify-content: center;
+    }
+
+     .header img{
+        width: 200px;
+    }
+
+    .header-menu a{
+        padding: 8px 12px;
+        font-size: 13px; 
+    }
+}
+
+
+/* ===== PROFESSIONAL FADE & TRANSITIONS UPGRADE ===== */
+* {
+    transition: all 0.3s ease-in-out;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+button:hover, a:hover {
+    transform: translateY(-3px);
+}
+
+.card, .section {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: 0.8s ease;
+}
+
+/* ===== GLOBAL SCROLL FADE-IN SYSTEM ===== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body *:not(script):not(style) {
+  opacity: 0;
+  transform: translateY(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+body *.show {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+

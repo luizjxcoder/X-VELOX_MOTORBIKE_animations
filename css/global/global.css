@@ -1,0 +1,78 @@
+body{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;color: #111111;
+}
+
+h1, h2, h3, h4, ul, p, blockquote, dd{
+    margin: 0px;
+}
+
+ul{
+    padding: 0px;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;/*Herda valor do pai-cor branco*/
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+/*Atribui bordas somente para arquivos jpg*/
+img [src$=".jpg"]{
+    border-radius: 4px;
+}
+
+/* ===== PROFESSIONAL FADE & TRANSITIONS UPGRADE ===== */
+* {
+    transition: all 0.3s ease-in-out;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+button:hover, a:hover {
+    transform: translateY(-3px);
+}
+
+.card, .section {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: 0.8s ease;
+}
+
+/* ===== GLOBAL SCROLL FADE-IN SYSTEM ===== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body *:not(script):not(style) {
+  opacity: 0;
+  transform: translateY(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+body *.show {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+

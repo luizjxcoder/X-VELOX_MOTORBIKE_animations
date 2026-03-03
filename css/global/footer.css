@@ -1,0 +1,115 @@
+.footer-bg{
+    background-color: var(--cor-12);
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: 3fr 5fr 4fr;
+    gap: 40px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.footer h3{
+    margin-bottom: 32px;
+}
+
+.footer-contato ul{
+    margin-bottom: 32px;
+}
+
+.footer-contato li:nth-child(even):after{
+    content: "";
+    display: block;
+    max-width: 360px;
+    height: 2px;
+    background: var(--cor-11);
+    margin-top: 16px;
+}
+
+.footer li{
+    margin-bottom: 16px;
+}
+
+.footer-redes{
+    display: flex;
+    gap: 32px;
+}
+
+.footer a:hover{
+    color: var(--cor-0);
+}
+
+.footer-copy{
+    grid-column: 1/-1;
+    margin-top: 40px;
+}
+
+@media(max-width: 800px){
+    .footer > img{
+        display: none;
+    }
+    .footer{
+        grid-template-columns:  1fr 1fr;
+    }
+}
+@media(max-width: 600px){
+    .footer{
+        grid-template-columns:  1fr;
+        gap: 60px;
+
+    }
+    .footer-copy{
+        margin-top: 0px;
+    }
+}
+/* ===== PROFESSIONAL FADE & TRANSITIONS UPGRADE ===== */
+* {
+    transition: all 0.3s ease-in-out;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+button:hover, a:hover {
+    transform: translateY(-3px);
+}
+
+.card, .section {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: 0.8s ease;
+}
+
+/* ===== GLOBAL SCROLL FADE-IN SYSTEM ===== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body *:not(script):not(style) {
+  opacity: 0;
+  transform: translateY(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+body *.show {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+

@@ -1,0 +1,92 @@
+@import"./global/global.css";
+@import"./global/header.css";
+@import"./global/footer.css";
+
+/*-------------UTILIDADES----------*/
+@import"./utilidades/componente.css";
+@import"./utilidades/tipografia.css";
+@import"./utilidades/cores.css";
+@import"./utilidades/formulario.css";
+@import"./utilidades/animacao.css";
+
+/*----------------HOME-------------*/
+@import"./home/introducao.css";
+@import"./home/tecnologia.css";
+@import"./home/parceiros.css";
+@import"./home/depoimento.css";
+
+/*----------------MOTOS-------------*/
+@import"./motos/motos.css";
+@import"./motos/motos-lista.css";
+
+/*----------------MOTO---------------*/
+@import"./moto/moto.css";
+@import"./moto/seguro.css";
+
+/*----------------SEGUROS-------------*/
+@import"./seguros/seguros.css";
+@import"./seguros/vantagens.css";
+@import"./seguros/perguntas.css";
+
+/*----------------CONTATO---------------*/
+@import"./contato/contato.css";
+@import"./contato/lojas.css";
+
+/*----------------ORÇAMENTO---------------*/
+@import"./orcamento/orcamento.css";
+
+/*----------------TERMOS---------------*/
+@import"./termos/termos.css";
+
+
+
+/* ===== PROFESSIONAL FADE & TRANSITIONS UPGRADE ===== */
+* {
+    transition: all 0.3s ease-in-out;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+button:hover, a:hover {
+    transform: translateY(-3px);
+}
+
+.card, .section {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: 0.8s ease;
+}
+
+/* ===== GLOBAL SCROLL FADE-IN SYSTEM ===== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body *:not(script):not(style) {
+  opacity: 0;
+  transform: translateY(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+body *.show {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+

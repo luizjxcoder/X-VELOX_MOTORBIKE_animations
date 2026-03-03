@@ -1,0 +1,127 @@
+.font-1-xs {
+    font: 400 0.75rem/1.35 "Poppins", sans-serif;/*/0.75 quando se tratar de line height*/
+  }
+  
+  .font-2-xs {
+    font: 400 0.875rem/1.43 "Roboto", sans-serif;
+  }
+  
+  .font-1-s {
+    font: 400 1rem/1.5 "Poppins", sans-serif;
+  }
+  
+  .font-2-s {
+    font: 400 1rem/1.5 "Roboto", sans-serif;
+  }
+  
+  .font-1-m,
+  .font-1-m-b {
+    font: 400 1.125rem/1.35 "Poppins", sans-serif;
+  }
+  
+  .font-1-m-b {
+    font-weight: 600;
+  }
+  
+  .font-2-m {
+    font: 500 1.125rem/1.35 "Roboto", sans-serif;
+  }
+  
+  .font-1-l {
+    font: 400 1.5rem/1.5 "Poppins", sans-serif;
+  }
+  
+  .font-2-l,
+  .font-2-l-b {
+    font: 400 1.5rem/1.5 "Roboto", sans-serif;
+  }
+  
+  .font-2-l-b {
+    font-weight: 500;
+    letter-spacing: 0.015em;
+    text-transform: uppercase;
+  }
+  
+  .font-1-xl {
+    font: 600 2rem/1.25 "Poppins", sans-serif;
+  }
+  
+  .font-2-xl {
+    font: 500 2rem/1.25 "Roboto", sans-serif;
+  }
+  
+  .font-1-xxl {
+    font: 600 4rem/1.125 "Poppins", sans-serif;
+  }
+  
+  @media (max-width: 1200px) {
+    .font-1-xxl {
+      font-size: 2rem;
+    }
+    .font-2-l,
+    .font-2-l-b {
+      font-size: 1.125rem;
+    }
+  }
+  
+  @media (max-width: 800px) {
+    .font-1-xxl {
+      font-size: 2rem;
+    }
+    .font-2-l,
+    .font-2-xl {
+      font-size: 1.5rem;
+    }
+  }
+
+
+/* ===== PROFESSIONAL FADE & TRANSITIONS UPGRADE ===== */
+* {
+    transition: all 0.3s ease-in-out;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+button:hover, a:hover {
+    transform: translateY(-3px);
+}
+
+.card, .section {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: 0.8s ease;
+}
+
+/* ===== GLOBAL SCROLL FADE-IN SYSTEM ===== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body *:not(script):not(style) {
+  opacity: 0;
+  transform: translateY(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+body *.show {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+

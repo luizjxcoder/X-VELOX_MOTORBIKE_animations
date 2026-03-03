@@ -1,0 +1,87 @@
+/* 4 Adicione o atributo data-anime ao elemento que
+deseja animar. Informe o total em milessegundos, que o JavaScript
+deve esperar até a animação iniciar 
+
+<h1 data-anime="500">Título do Site</h1>
+<p data-anime="1000">Descrição da Página</p>
+<button data-anime="1500">Clique Aqui</button>
+
+ 5 Para criar animações diferentes, adicione classes
+aos elementos que deseja diferenciar. E defina o transform
+inicial da animação na classe 
+
+<h1 data-anime="500" class="fadeInDown">Título do Site</h1>
+<p data-anime="1000" class="fadeInDown">Descrição da Página</p>
+<button data-anime="1500">Clique Aqui</button>*/
+
+.js .fadeInDown {
+  transform: translate3d(0, -20px, 0);
+}
+.js .fadeInUp {
+  transform: translate3d(0, 20px, 0);
+}
+.js .fadeInRight {
+  transform: translate3d(20px, 0, 0);
+}
+.js .fadeInLeft {
+  transform: translate3d(-20px, 0, 0);
+}
+
+.js [data-anime] {
+  opacity: 0;
+}
+.js .anime {
+  opacity: 1;
+  transform: none;
+  transition: transform 0.8s, opacity 0.8s;
+}
+/* ===== PROFESSIONAL FADE & TRANSITIONS UPGRADE ===== */
+* {
+    transition: all 0.3s ease-in-out;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+button:hover, a:hover {
+    transform: translateY(-3px);
+}
+
+.card, .section {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: 0.8s ease;
+}
+
+/* ===== GLOBAL SCROLL FADE-IN SYSTEM ===== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body *:not(script):not(style) {
+  opacity: 0;
+  transform: translateY(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+body *.show {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
